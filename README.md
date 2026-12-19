@@ -1,8 +1,8 @@
 # Awesome Reachy Mini [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
-A curated, code-first list of SDKs, voice and LLM stacks, MCP servers, Hugging Face Spaces, simulation helpers, and hardware mods for [Pollen Robotics Reachy Mini](https://www.pollen-robotics.com/reachy-mini/).
+A curated, code-first list of SDKs, voice and LLM stacks, MCP servers, Hugging Face Spaces, 3D-printable mods, build logs, and simulation helpers for [Pollen Robotics Reachy Mini](https://www.pollen-robotics.com/reachy-mini/).
 
-Unlike broad robotics paper lists, this repository focuses on runnable code, deployable apps, tooling, and reproducible hardware builds.
+Unlike broad robotics paper lists, this repository focuses on runnable code, deployable Hugging Face Spaces, reproducible hardware builds, and practical engineering writeups.
 
 ## Contents
 
@@ -10,8 +10,10 @@ Unlike broad robotics paper lists, this repository focuses on runnable code, dep
 - [Voice, Local LLM & Embodied AI Apps](#voice-local-llm--embodied-ai-apps)
 - [MCP Servers & AI Coding Tools](#mcp-servers--ai-coding-tools)
 - [Privacy-First & Utility Apps](#privacy-first--utility-apps)
-- [Hardware Mods, DIY & AR Controllers](#hardware-mods-diy--ar-controllers)
-- [Hugging Face Spaces](#hugging-face-spaces)
+- [Hugging Face Spaces (Official)](#hugging-face-spaces-official)
+- [Hugging Face Spaces (Community)](#hugging-face-spaces-community)
+- [Hardware Mods, 3D Prints, DIY & AR](#hardware-mods-3d-prints-diy--ar)
+- [Build Logs & Technical Guides](#build-logs--technical-guides)
 - [Packaging & Ecosystem](#packaging--ecosystem)
 - [Official Links & Community](#official-links--community)
 
@@ -29,6 +31,7 @@ Unlike broad robotics paper lists, this repository focuses on runnable code, dep
 
 ## Voice, Local LLM & Embodied AI Apps
 
+- [Sparky (algal/sparky)](https://github.com/algal/sparky) - Expressive Reachy Mini Lite companion orchestrated by OpenClaw with persistent personality, face/voice perception, and multi-host skills ([Project writeup](https://alexisgallagher.com/posts/2026/hello-sparky/)).
 - [NVIDIA-AI-IOT/reachy-mini-jetson-assistant](https://github.com/NVIDIA-AI-IOT/reachy-mini-jetson-assistant) - Fully local voice-and-vision assistant for Reachy Mini Lite running on NVIDIA Jetson Orin Nano.
 - [suharvest/reachy-claw](https://github.com/suharvest/reachy-claw) - Sub-200ms voice assistant powered by `sherpa-onnx` and OpenClaw.
 - [tomrikert/clawbody](https://github.com/tomrikert/clawbody) - Gives an OpenClaw AI agent a physical Reachy Mini body.
@@ -52,19 +55,52 @@ Unlike broad robotics paper lists, this repository focuses on runnable code, dep
 - [Geri2306/doorbell_watch](https://github.com/Geri2306/doorbell_watch) - Local doorbell sound-pattern detector that stores only a sound fingerprint, never raw audio.
 - [Geri2306/consent_face_id](https://github.com/Geri2306/consent_face_id) - Local consent-only face recognition that stores numeric embeddings, never images.
 
-## Hardware Mods, DIY & AR Controllers
+## Hugging Face Spaces (Official)
+
+Reachy Mini uses Hugging Face Spaces as its native one-click app ecosystem.
+
+- [pollen-robotics on Hugging Face](https://huggingface.co/pollen-robotics) - Official Pollen Robotics organization with Spaces, datasets, and demos.
+- [Reachy Mini Website Space](https://huggingface.co/spaces/pollen-robotics/reachy-mini-website) - Official interactive Reachy Mini portal and app directory.
+- [Reachy Mini Assembly Guide](https://huggingface.co/spaces/pollen-robotics/Reachy_Mini_Assembly_Guide) - Step-by-step interactive assembly guide for Reachy Mini Wireless.
+- [Reachy Mini Skins](https://huggingface.co/spaces/pollen-robotics/reachy-mini-skins) - Official gallery of printable skins and visual customizations.
+- [Reachy Mini Debug & CI Testbench](https://huggingface.co/spaces/pollen-robotics/reachy_mini_testbench) - Hardware diagnostics and CI validation testbench.
+- [Reachy Mini Remote Control App](https://huggingface.co/spaces/pollen-robotics/reachy_mini_remote_control_app) - Official browser-based remote control Space.
+- [Reachy Mini Radio](https://huggingface.co/spaces/pollen-robotics/reachy_mini_radio) - Official radio player app for Reachy Mini.
+- [Reachy Mini Clock](https://huggingface.co/spaces/pollen-robotics/reachy_mini_clock) - Displays the current time using Reachy Mini's antennas.
+
+## Hugging Face Spaces (Community)
+
+- [Reachy Phone Home](https://huggingface.co/spaces/itsMarco-G/reachy_phone_home) - Phone-focus companion that watches via camera and reacts when you pick up your phone.
+- [Baby Reachy-Mini Companion](https://huggingface.co/spaces/ravediamond/baby-reachy-mini-companion) - Fully local AI companion for babies and kids.
+- [Reachy Dance Duo](https://huggingface.co/spaces/TwinPeaksTownie/reachy-dance-duo) - Turn any song into a live Reachy dance party (JS app).
+- [3D Web Visualizer](https://huggingface.co/spaces/8bitkick/reachy_mini_3d_web_viz) - Real-time 3D visualization of Reachy Mini in the browser.
+- [Reachy Mini for Home Assistant](https://huggingface.co/spaces/djhui5710/reachy_mini_home_assistant) - Deep Home Assistant smart-home integration Space.
+- [Reachy Language Partner](https://huggingface.co/spaces/mattdotvaughn/reachy_mini_language_tutor) - Conversational language practice tutor running on Reachy Mini.
+- [Reachy Alive](https://huggingface.co/spaces/HTurlet15/reachy_alive) - Vision-driven idle life and presence behaviors so Reachy feels alive between tasks.
+- [Fast On-Device AI Reactions](https://huggingface.co/spaces/8bitkick/reachy_mini_reactions) - Low-latency local voice reactions running on Raspberry Pi or Mac.
+- [Dance Dance Reachy](https://huggingface.co/spaces/gsalmon/dance_dance_reachy) - Interactive dance-off game with Reachy Mini.
+- [Reachy Stories](https://huggingface.co/spaces/Anne-Charlotte/reachy-stories) - Interactive story creation app (JS app).
+- [Reachy Arcade](https://huggingface.co/spaces/cdeplanne/reachy-arcade) - Six retro arcade games played with Reachy Mini (JS app).
+- [Reachy Mini Minder](https://huggingface.co/spaces/Boopster/reachy_mini_minder) - Voice-first care and reminder companion.
+- [Reachy Mini Metronome](https://huggingface.co/spaces/Boopster/reachy_mini_metronome) - Physical motion metronome app.
+- [Reachy's Brain](https://huggingface.co/spaces/robertkeus/reachys-brain) - iOS voice assistant with TTS, animations, and vision.
+- [Reachy Mirror](https://huggingface.co/spaces/Domotick/reachy_mirror) - Mirrors your physical movements and expressions in real time.
+
+## Hardware Mods, 3D Prints, DIY & AR
 
 - [algoryn-nl/reachy-mini-esp32-eyes](https://github.com/algoryn-nl/reachy-mini-esp32-eyes) - Controllable ESP32 eyes hardware mod and reference base for custom add-ons.
 - [vjg28/diy-reachy-mini](https://github.com/vjg28/diy-reachy-mini) - DIY Reachy Mini built from off-the-shelf generic parts (~$93 BOM) with no custom PCB.
 - [V4C38/spectacles-reachy-mini](https://github.com/V4C38/spectacles-reachy-mini) - Snap Spectacles AR controller for Reachy Mini.
 - [brainwavecollective/reachy-eyes](https://github.com/brainwavecollective/reachy-eyes) - Controllable LED eyes modification for Reachy Mini.
+- [Reachy Mini Lite Base (Printables)](https://www.printables.com/model/1871263-reachy-mini-lite-base) - 3D-printable base enclosure for mounting a Raspberry Pi and hiding wiring beneath Reachy Mini Lite.
 
-## Hugging Face Spaces
+## Build Logs & Technical Guides
 
-- [pollen-robotics on Hugging Face](https://huggingface.co/pollen-robotics) - Official Pollen Robotics organization with official Spaces, datasets, and demos.
-- [baby-reachy-mini-companion](https://huggingface.co/spaces/ravediamond/baby-reachy-mini-companion) - Community companion app Space for Reachy Mini.
-- [reachy_phone_home](https://huggingface.co/spaces/itsMarco-G/reachy_phone_home) - Community remote communication Space for Reachy Mini.
-- [reachy_mini_reactions](https://huggingface.co/spaces/8bitkick/reachy_mini_reactions) - Community expressive reaction triggers Space for Reachy Mini.
+- [Hello Sparky (Alexis Gallagher)](https://alexisgallagher.com/posts/2026/hello-sparky/) - Architecture and build log for turning Reachy Mini Lite into an always-on OpenClaw companion agent.
+- [Sparky at NVIDIA GTC](https://alexisgallagher.com/posts/2026/sparky-gtc/) - Field notes on running a local Reachy Mini voice agent on a live exhibition floor (noise, enrollment, offline inference).
+- [Local Reachy Mini Conversation (Hugging Face Blog)](https://huggingface.co/blog/local-reachy-mini-conversation) - Step-by-step guide to running a 100% local speech-to-speech pipeline on Reachy Mini.
+- [Teaching Reachy Mini Empathy (Hugging Face Blog)](https://huggingface.co/blog/andito/reachy-mini-comes-alive-teaching-reachy-empathy) - Using lightweight local classifiers to trigger nonverbal head and antenna expressions in sync with speech.
+- [Reachy Mini App Store (Hugging Face Blog)](https://huggingface.co/blog/clem/reachymini-appstore) - How to build, package, and distribute Reachy Mini apps via Hugging Face Spaces.
 
 ## Packaging & Ecosystem
 
