@@ -32,6 +32,7 @@ Unlike broad robotics paper lists, this repository focuses on runnable code, dep
 ## Voice, Local LLM & Embodied AI Apps
 
 - [Sparky (algal/sparky)](https://github.com/algal/sparky) - Expressive Reachy Mini Lite companion orchestrated by OpenClaw with persistent personality, face/voice perception, and multi-host skills ([Project writeup](https://alexisgallagher.com/posts/2026/hello-sparky/)).
+- [OriNachum/reachy-nova](https://github.com/OriNachum/reachy-nova) - Voice, vision, and browser AI brain for Reachy Mini built on Amazon Nova Sonic with head-patting interaction.
 - [NVIDIA-AI-IOT/reachy-mini-jetson-assistant](https://github.com/NVIDIA-AI-IOT/reachy-mini-jetson-assistant) - Fully local voice-and-vision assistant for Reachy Mini Lite running on NVIDIA Jetson Orin Nano.
 - [suharvest/reachy-claw](https://github.com/suharvest/reachy-claw) - Sub-200ms voice assistant powered by `sherpa-onnx` and OpenClaw.
 - [tomrikert/clawbody](https://github.com/tomrikert/clawbody) - Gives an OpenClaw AI agent a physical Reachy Mini body.
@@ -60,6 +61,7 @@ Unlike broad robotics paper lists, this repository focuses on runnable code, dep
 Reachy Mini uses Hugging Face Spaces as its native one-click app ecosystem.
 
 - [pollen-robotics on Hugging Face](https://huggingface.co/pollen-robotics) - Official Pollen Robotics organization with Spaces, datasets, and demos.
+- [Reachy Mini Hub Space](https://huggingface.co/spaces/pollen-robotics/Reachy_Mini) - Official all-in-one Reachy Mini portal from assembly to getting started.
 - [Reachy Mini Website Space](https://huggingface.co/spaces/pollen-robotics/reachy-mini-website) - Official interactive Reachy Mini portal and app directory.
 - [Reachy Mini Assembly Guide](https://huggingface.co/spaces/pollen-robotics/Reachy_Mini_Assembly_Guide) - Step-by-step interactive assembly guide for Reachy Mini Wireless.
 - [Reachy Mini Skins](https://huggingface.co/spaces/pollen-robotics/reachy-mini-skins) - Official gallery of printable skins and visual customizations.
@@ -72,6 +74,10 @@ Reachy Mini uses Hugging Face Spaces as its native one-click app ecosystem.
 
 - [Reachy Phone Home](https://huggingface.co/spaces/itsMarco-G/reachy_phone_home) - Phone-focus companion that watches via camera and reacts when you pick up your phone.
 - [Baby Reachy-Mini Companion](https://huggingface.co/spaces/ravediamond/baby-reachy-mini-companion) - Fully local AI companion for babies and kids.
+- [Hello World (146 APIs & 81 Emotions)](https://huggingface.co/spaces/panny247/hello_world) - Multi-purpose Reachy Mini app bundling 146 API integrations and 81 expressive emotions.
+- [cookAIware](https://huggingface.co/spaces/jimenezcarrero/cookAIware) - Family kitchen companion for tracking food inventory, meal plans, and shopping lists.
+- [Megan - Reachy Mini Robot Brain](https://huggingface.co/spaces/Halfzipp/reachy_mini_megan) - Conversational robot brain Space for Reachy Mini.
+- [Chord Guessing Game](https://huggingface.co/spaces/brucechou1983/chord_guessing_game) - Interactive musical chord guessing game on Reachy Mini.
 - [Reachy Dance Duo](https://huggingface.co/spaces/TwinPeaksTownie/reachy-dance-duo) - Turn any song into a live Reachy dance party (JS app).
 - [3D Web Visualizer](https://huggingface.co/spaces/8bitkick/reachy_mini_3d_web_viz) - Real-time 3D visualization of Reachy Mini in the browser.
 - [Reachy Mini for Home Assistant](https://huggingface.co/spaces/djhui5710/reachy_mini_home_assistant) - Deep Home Assistant smart-home integration Space.
@@ -101,6 +107,8 @@ Reachy Mini uses Hugging Face Spaces as its native one-click app ecosystem.
 - [Local Reachy Mini Conversation (Hugging Face Blog)](https://huggingface.co/blog/local-reachy-mini-conversation) - Step-by-step guide to running a 100% local speech-to-speech pipeline on Reachy Mini.
 - [Teaching Reachy Mini Empathy (Hugging Face Blog)](https://huggingface.co/blog/andito/reachy-mini-comes-alive-teaching-reachy-empathy) - Using lightweight local classifiers to trigger nonverbal head and antenna expressions in sync with speech.
 - [Reachy Mini App Store (Hugging Face Blog)](https://huggingface.co/blog/clem/reachymini-appstore) - How to build, package, and distribute Reachy Mini apps via Hugging Face Spaces.
+- [Make and Publish Your Reachy Mini Apps (Pollen Robotics)](https://huggingface.co/blog/pollen-robotics/make-and-publish-your-reachy-mini-apps) - Official developer walkthrough for creating and shipping Reachy Mini apps.
+- [Reachy Mini Tutorials](https://www.reachyminitutorials.com/) - Community hub with assembly tips, post-setup walkthroughs, and curated monthly app highlights.
 
 ## Packaging & Ecosystem
 
@@ -111,8 +119,10 @@ Reachy Mini uses Hugging Face Spaces as its native one-click app ecosystem.
 ## Official Links & Community
 
 - [Pollen Robotics Reachy Mini](https://www.pollen-robotics.com/reachy-mini/) - Official product page and specifications.
+- [Official Reachy Mini Docs](https://huggingface.co/docs/reachy_mini/index) - Official SDK, setup, and developer documentation on Hugging Face ([Troubleshooting](https://huggingface.co/docs/reachy_mini/troubleshooting)).
 - [Pollen Robotics GitHub](https://github.com/pollen-robotics) - Official open-source repositories.
 - [Pollen Robotics Discord](https://discord.gg/pollen-robotics) - Official developer and builder community.
+- [r/ReachyMiniDev](https://www.reddit.com/r/ReachyMiniDev/) - Community subreddit for Reachy Mini builders and app developers.
 
 ## Contributing
 
