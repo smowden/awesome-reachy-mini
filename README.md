@@ -109,6 +109,7 @@ Reachy Mini uses Hugging Face Spaces as its native one-click app ecosystem.
 - [Reachy Mini App Store (Hugging Face Blog)](https://huggingface.co/blog/clem/reachymini-appstore) - How to build, package, and distribute Reachy Mini apps via Hugging Face Spaces.
 - [Make and Publish Your Reachy Mini Apps (Pollen Robotics)](https://huggingface.co/blog/pollen-robotics/make-and-publish-your-reachy-mini-apps) - Official developer walkthrough for creating and shipping Reachy Mini apps.
 - [Reachy Mini Tutorials](https://www.reachyminitutorials.com/) - Community hub with assembly tips, post-setup walkthroughs, and curated monthly app highlights.
+- [Reachy Mini Local Voice & MCP Guides (HumanoidHacker)](https://humanoidhacker.dev/reachy-mini/local-voice-stacks/) - Comparison of offline Ollama/edge voice stacks plus step-by-step [MCP setup](https://humanoidhacker.dev/use-cases/reachy-mini-mcp/).
 
 ## Packaging & Ecosystem
 
