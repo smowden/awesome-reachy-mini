@@ -53,6 +53,7 @@ Unlike broad robotics paper lists, this repository focuses on runnable code, dep
 
 ## Privacy-First & Utility Apps
 
+- [luchtan-GIT/m4r-data](https://github.com/luchtan-GIT/m4r-data/tree/main/robot-listener) - Python utility that compares Reachy Mini microphone levels with a reference performance locally without saving raw audio.
 - [Geri2306/doorbell_watch](https://github.com/Geri2306/doorbell_watch) - Local doorbell sound-pattern detector that stores only a sound fingerprint, never raw audio.
 - [Geri2306/consent_face_id](https://github.com/Geri2306/consent_face_id) - Local consent-only face recognition that stores numeric embeddings, never images.
 
